@@ -1,0 +1,5 @@
+# 행성파 실험실 · 화면 파일 위치(구글 드라이브, 링크 공개)
+# 새 버전을 올릴 때 아래 ID만 바꾸면 자동으로 다시 배포돼요.
+OG_ID=12eQD9ykx3ZBmPDaePVqSlqIb2zlDvYuG
+INDEX_ID=1QZR4NDR1RfHlE0FxandYsE6WPQ0FPnmX
+FIGS_ID=1XJVqACLVFEZN_Ni6bDJjwFx5imeXpArH
